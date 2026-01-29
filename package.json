@@ -1,0 +1,14 @@
+{
+  "name": "nextplay-rules-quiz-fullstack",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix web install",
+    "dev": "concurrently -k \"npm --prefix server run dev\" \"npm --prefix web run dev\"",
+    "test": "npm --prefix server test",
+    "build": "npm --prefix server run build && npm --prefix web run build"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
